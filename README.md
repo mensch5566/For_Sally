@@ -10,7 +10,7 @@ A birthday card for Sally: Lulu draws the wish in golden thread.
 
 | Path | What |
 |---|---|
-| `docs/index.html` | The page (served by GitHub Pages from the `gh-pages` branch, `/docs`) |
-| `docs/Lulu_for_Sally.mp4` | The birthday video |
-| `docs/404.jpg` | The card shown after the cutoff |
+| `index.html` | The page (served by GitHub Pages from the `main` branch, `/`) |
+| `Lulu_for_Sally.mp4` | The birthday video |
+| `404.jpg` | The card shown after the cutoff |
 | `print/QR_For_Sally.png` | QR code for the printed card; points straight at the page URL |
