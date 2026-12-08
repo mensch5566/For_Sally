@@ -45,13 +45,13 @@
   if (preview404 || Date.now() >= CUTOFF) {
     const img = document.createElement('img');
     img.className = 'gone-card';
-    img.src = '404.jpg';
+    img.src = 'assets/404.jpg';
     img.alt = '404';
     stage.appendChild(img);
   } else {
     const film = document.createElement('video');
     film.className = 'film';
-    film.src = 'Lulu_for_Sally.mp4';
+    film.src = 'assets/Lulu_for_Sally.mp4';
     film.autoplay = true;
     film.muted = true;
     film.playsInline = true;
